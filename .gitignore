@@ -1,0 +1,7 @@
+site/
+.obsidian/
+__pycache__/
+*.exe
+*.zip
+.DS_Store
+Thumbs.db
